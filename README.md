@@ -106,7 +106,7 @@ A connected app is you and no more. It reaches the tables you sit at with the se
 
 ## Tools
 
-119 tools in fourteen groups as of November 2026. The server is the source of truth: your client lists exactly the tools your sign-in allows, and [gettavern.app/developers](https://gettavern.app/developers#reference) always shows the current catalog with every argument. Every tool carries a title and read-only or destructive hints.
+125 tools in fourteen groups as of December 2026. The server is the source of truth: your client lists exactly the tools your sign-in allows, and [gettavern.app/developers](https://gettavern.app/developers#reference) always shows the current catalog with every argument. Every tool carries a title and read-only or destructive hints.
 
 Campaigns are named by slug, sessions by their play date (`YYYY-MM-DD`), and wiki pages and characters by slug. Start with `list_campaigns`.
 
@@ -114,7 +114,7 @@ To load fewer tools, add `?toolsets=` to the address with any of the group keys 
 
 ### You
 
-Who the credential is, your public profile, your invitations and feedback.
+Who the credential is, your public profile, your invitations, feedback, the survey and the public roadmap.
 
 | Tool | What it does | Scope |
 | --- | --- | --- |
@@ -127,6 +127,12 @@ Who the credential is, your public profile, your invitations and feedback.
 | `get_public_profile` | Read a public profile | read |
 | `send_feedback` | Send feedback | write |
 | `list_my_feedback` | List my feedback | read |
+| `get_survey` | Get the feedback survey | read |
+| `answer_survey` | Answer the feedback survey | write |
+| `list_roadmap` | Read the public roadmap | read |
+| `suggest_roadmap_idea` | Suggest a roadmap idea | write |
+| `vote_on_roadmap_idea` | Vote on a roadmap idea | write |
+| `delete_my_roadmap_idea` | Take down my roadmap idea | delete |
 
 ### Campaigns and seats
 
